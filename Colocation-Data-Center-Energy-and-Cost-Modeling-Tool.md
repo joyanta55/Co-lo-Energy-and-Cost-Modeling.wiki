@@ -1,5 +1,3 @@
-## Colocation Data Center Energy and Cost Modeling Tool 
-
 ### Colocation data center
 Today, when deploying software to the cloud, organizations generally have three main options. Each deployment type places different responsibilities on the user:
 * **Cloud vendors**
